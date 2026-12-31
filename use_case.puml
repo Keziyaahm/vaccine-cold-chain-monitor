@@ -1,0 +1,29 @@
+
+@startuml
+title Vaccine Cold Chain Monitoring System - Use Case Diagram
+
+left to right direction
+
+actor Admin
+actor "Health Worker" as Worker
+
+rectangle "Vaccine Cold Chain Monitoring System" {
+
+    usecase "Login" as UC1
+    usecase "Monitor Temperature" as UC2
+    usecase "View Temperature Status" as UC3
+    usecase "Receive Alerts" as UC4
+    usecase "Manage Vaccine Storage" as UC5
+    usecase "Generate Reports" as UC6
+
+    Admin --> UC1
+    Admin --> UC5
+    Admin --> UC6
+
+    Worker --> UC1
+    Worker --> UC2
+    Worker --> UC3
+    Worker --> UC4
+}
+
+@enduml
